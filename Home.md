@@ -13,4 +13,5 @@ Write text.  Preview graphic.
 
 Blank lines makes line break,  paragraph even - or they clutter together, as above in the dot list
 
+Got it's own url =.../sandbox.wiki.git
 
